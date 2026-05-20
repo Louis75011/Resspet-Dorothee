@@ -261,15 +261,18 @@ export default function App() {
                       Fédération de santé Île-de-France
                     </span>
                     
-                    {/* H1 obligatoirement unique au format demandé */}
+                    {/* H1 obligatoirement unique représentant le slogan de la pièce jointe */}
                     <h1 className="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight leading-tight text-slate-900">
-                      Trouvez un soutien psychologique <br className="hidden md:inline" />
-                      en <span className="text-[#3B6FBE]">Île-de-France</span>
+                      Parler, c&apos;est déjà <span className="text-[#3B6FBE]">avancer</span>.
                     </h1>
+
+                    <h2 className="text-lg sm:text-xl font-bold text-slate-800 tracking-tight -mt-2">
+                      Trouvez un soutien psychologique en Île-de-France
+                    </h2>
                     
-                    {/* Sous-titre exact demandé */}
-                    <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl font-normal">
-                      Le réseau <strong className="font-semibold text-slate-900">RESSPET</strong> recense les structures d'aide psychologique accessibles aux étudiants : BAPU, services de santé universitaires, associations d'écoute et structures spécialisées.
+                    {/* Description plus succincte demandée */}
+                    <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl font-normal">
+                      Le réseau <strong className="font-semibold text-slate-900">RESSPET</strong> recense de façon exhaustive les structures agréées gratuites ou conventionnées dédiées à l&apos;écoute et à la thérapie étudiante.
                     </p>
                     
                     <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto mt-4">
