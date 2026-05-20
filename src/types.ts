@@ -1,16 +1,26 @@
 export interface Structure {
-  id: string;
-  name: string;
-  type: 'BAPU' | 'SSE' | 'Asso' | 'RESSPET';
-  department: '75' | '77' | '78' | '91' | '92' | '93' | '94' | '95';
-  pricing: 'Gratuit' | 'Remboursé SS' | 'Payant';
+  id: number;
+  nom: string;
+  type: 'BAPU' | 'SSE' | 'Association' | 'RESSPET';
+  adresse: string;
+  ville: string;
+  departement: '75' | '77' | '78' | '91' | '92' | '93' | '94' | '95';
+  telephone: string;
+  email: string;
+  site: string;
+  horaires: string;
+  delaiRDV: string;
+  prise_en_charge: 'Gratuit' | 'Sécu/mutuelle' | 'Payant';
   teleconsultation: boolean;
-  city: string;
-  address: string;
-  phone: string;
-  website: string;
+  urgence: boolean;
+  sans_mutuelle: boolean;
   description: string;
-  faqList?: { question: string; answer: string }[];
+  faq: {
+    sans_mutuelle: string;
+    delai: string;
+    urgence: string;
+    teleconsult: string;
+  };
 }
 
 export interface BlogPost {
