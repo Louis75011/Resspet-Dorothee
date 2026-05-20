@@ -1,0 +1,6 @@
+{
+  "name": "RESSPET - Santé Mentale Étudiante IDF",
+  "description": "Réseau d'orientation et d'accompagnement pour la santé mentale des étudiants en Île-de-France. Annuaire des structures d'aide psychologique gratuite et remboursée.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
